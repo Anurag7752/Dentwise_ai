@@ -7,6 +7,7 @@ import { CalendarIcon, CrownIcon, HomeIcon, MicIcon } from "lucide-react";
 
 function Navbar() {
   const { user } = useUser();
+  1;
   const pathname = usePathname();
 
   return (
@@ -23,6 +24,7 @@ function Navbar() {
               className="w-11"
             />
           </Link>
+
           <div className="flex items-center gap-6">
             <Link
               href="/dashboard"
@@ -35,6 +37,7 @@ function Navbar() {
               <HomeIcon className="w-4 h-4" />
               <span className="hidden md:inline">Dashboard</span>
             </Link>
+
             <Link
               href="/appointments"
               className={`flex items-center gap-2 transition-colors hover:text-foreground ${
@@ -46,6 +49,7 @@ function Navbar() {
               <CalendarIcon className="w-4 h-4" />
               <span className="hidden md:inline">Appointments</span>
             </Link>
+
             <Link
               href="/voice"
               className={`flex items-center gap-2 transition-colors hover:text-foreground ${

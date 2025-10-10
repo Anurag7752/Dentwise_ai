@@ -15,6 +15,7 @@ async function AdminPage() {
   if (!adminEmail || userEmail !== adminEmail) redirect("/dashboard");
 
   return <AdminDashboardClient />;
+
 }
 
 export default AdminPage;

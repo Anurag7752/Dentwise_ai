@@ -2,6 +2,7 @@ import Image from "next/image";
 import { currentUser } from "@clerk/nextjs/server";
 
 export default async function WelcomeSection() {
+  
   const user = await currentUser();
 
   return (
